@@ -1,0 +1,55 @@
+﻿=====================================================================
+ Fate/EXTRA Record (Demo) - Tradução PT-BR (não oficial)
+ Tradução por @kawo_kaiyo (twt)
+ Versão 1.2 - veja CHANGELOG.txt para o histórico de mudanças
+=====================================================================
+
+Tradução feita por fã, a partir do texto original em japonês, para a
+DEMO de Fate/EXTRA Record. Não é afiliada à TYPE-MOON nem à publicadora.
+É necessário ter a demo original instalada (Steam). Nenhum arquivo do
+jogo é alterado: o patch funciona como um mod separado.
+
+
+COMO INSTALAR (modo fácil)
+--------------------------
+1. Extraia TODOS os arquivos deste RAR em uma pasta qualquer.
+2. Feche o jogo, se estiver aberto.
+3. Dê dois cliques em  instalar.bat
+   (ele acha a pasta do jogo sozinho; se não achar, pede para você
+   escolher a pasta "Fate EXTRA Record Demo").
+4. Abra o jogo normalmente pela Steam.
+
+
+COMO INSTALAR (manual)
+----------------------
+Copie o arquivo  pakchunk99-PTBR_P.pak  para a pasta:
+
+   <pasta do jogo>\Record\Content\Paks\~mods\
+
+Se a pasta ~mods não existir, crie-a (com o til ~ no início).
+Pasta padrão da Steam:
+   C:\Program Files (x86)\Steam\steamapps\common\Fate EXTRA Record Demo
+
+
+COMO DESINSTALAR
+----------------
+Execute desinstalar.bat, ou apague o arquivo pakchunk99-PTBR_P.pak
+da pasta ~mods. O jogo volta ao inglês.
+
+
+OBSERVAÇÕES
+-----------
+- Foi traduzido o conteúdo da demo (menus, história, batalhas e
+  falas). Partes que não aparecem na demo continuam em inglês.
+- Termos mantidos em inglês: nomes de classe (Saber, Archer, Caster,
+  Lancer, Rider...), Moon Cell, SE.RA.PH, Wizard, PPT e os nomes dos
+  Fantasmas Nobres.
+- Para atualizar o patch para uma versão nova, feche o jogo e rode o
+  instalar.bat da versão nova (não precisa desinstalar antes).
+- Se o jogo for atualizado, reinstale o patch. Se algo ficar estranho
+  após uma atualização, desinstale o patch.
+- Encontrou erro, texto em inglês ou algo cortado? Avise
+  @kawo_kaiyo no Twitter/X, de preferência com um print.
+
+Fate/EXTRA Record © TYPE-MOON. Todos os direitos reservados aos seus
+respectivos titulares.

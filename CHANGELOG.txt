@@ -1,0 +1,61 @@
+﻿=====================================================================
+ Fate/EXTRA Record (Demo) - Tradução PT-BR (não oficial)
+ HISTÓRICO DE VERSÕES (changelog)
+=====================================================================
+
+Para atualizar: feche o jogo e rode instalar.bat da versão nova.
+(Ele substitui o patch antigo. Não precisa desinstalar antes.)
+
+As versões mais novas ficam no topo.
+
+
+---------------------------------------------------------------------
+ v1.2 - 22/12/2026
+---------------------------------------------------------------------
+NOVO
+- Concordância de gênero do protagonista em adjetivos e particípios
+  que se referem ao jogador: cansado/cansada, exausto/exausta,
+  pronto/pronta, curioso/curiosa, preocupado/preocupada,
+  inseguro/insegura, sozinho/sozinha, confuso/confusa etc.
+  Vale para as falas dos Servos e de outros personagens ao jogador,
+  para a narração em primeira pessoa e para as opções de resposta.
+  (~200 falas; alguns casos raros podem ter passado.)
+
+---------------------------------------------------------------------
+ v1.1 - 22/12/2026
+---------------------------------------------------------------------
+NOVO
+- Gênero do protagonista: Mestre/Mestra e Pretor/Pretora agora
+  mudam conforme o protagonista escolhido (Servos e narração).
+  Inclui "meu querido Mestre / minha querida Mestra", "Mestre sem
+  memória / Mestra sem memória" etc.
+- Imagens traduzidas: "INÍCIO DA BATALHA" (tela de início de luta) e
+  "RESULTADO" (tela de resultado).
+- Tela de resultado: "EXP OBTIDO", "PPT OBTIDO" e "TOTAL".
+- Conversas dos Servos no My Room e na Arena que ainda estavam em
+  inglês agora estão traduzidas (Saber, Archer e Tamamo: ~130 falas).
+
+CORREÇÕES
+- Termos que o jogo mantém em inglês voltaram ao original: Trigger
+  Key (α a ξ), Primary Trigger, Secondary Trigger, quest, boss, mana,
+  Script Shell, Enemies, game over, Moon Cell etc. (antes estavam
+  traduzidos, como "Chave de Gatilho").
+- Removidos os parênteses com explicações entre parênteses, como
+  "pedido (quest)" e "Desiste (abandone)". Eram notas minhas, não
+  fazem parte do jogo.
+- Artigo antes do nome da classe do Servo: "de Saber", "com Saber"
+  (sem "o"), pois a classe muda conforme o Servo e o gênero errava.
+  Também corrigido "a Rider" (Drake).
+- Opção de resposta "Yo, check it!" traduzida ("Confere aí, mano!").
+- Revisão de naturalidade em vários diálogos.
+
+
+---------------------------------------------------------------------
+ v1.0 - versão inicial
+---------------------------------------------------------------------
+- Tradução PT-BR da demo: história, falas de batalha, menus e
+  interface, refeita a partir do texto original em japonês.
+- Termos: Mestre, Servo, Fantasma Nobre, Código Místico, Santo
+  Graal, Selo de Comando, Espírito Heroico, Batalha Decisiva.
+- Créditos no título: "(c)TYPE-MOON | Trad. @kawo_kaiyo".
+- Instalador e desinstalador (instalar.bat / desinstalar.bat).
