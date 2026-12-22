@@ -3,6 +3,8 @@
 Tradução **não oficial** para o português do Brasil da demo de *Fate/EXTRA Record*.
 Funciona como mod (pak em Record/Content/Paks/~mods) e **não altera os arquivos originais** do jogo.
 
+Também pretendo traduzir o restante do jogo, assim que lançar o jogo completo!
+
 Tradução: @kawo_kaiyo
 
 ## Instalação
